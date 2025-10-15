@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\456\Leetcode_1812\bin\Debug\net8.0\Leetcode_1812.exe
+C:\Users\Administrator\Desktop\456\Leetcode_1812\bin\Debug\net8.0\Leetcode_1812.deps.json
+C:\Users\Administrator\Desktop\456\Leetcode_1812\bin\Debug\net8.0\Leetcode_1812.runtimeconfig.json
+C:\Users\Administrator\Desktop\456\Leetcode_1812\bin\Debug\net8.0\Leetcode_1812.dll
+C:\Users\Administrator\Desktop\456\Leetcode_1812\bin\Debug\net8.0\Leetcode_1812.pdb
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.dll
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\refint\Leetcode_1812.dll
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.pdb
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\Leetcode_1812.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\456\Leetcode_1812\obj\Debug\net8.0\ref\Leetcode_1812.dll
